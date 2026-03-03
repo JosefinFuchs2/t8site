@@ -13,12 +13,24 @@
 
         <nav class="mainnav">
           <ul>
-            <li><a href="productlist.html">Accessories</a></li>
-            <li><a href="productlist.html">Apparel</a></li>
-            <li><a href="productlist.html">Footwear</a></li>
-            <li><a href="productlist.html">Free Items</a></li>
-            <li><a href="productlist.html">Personal Care</a></li>
-            <li><a href="productlist.html">Sporting Goods</a></li>
+            <li>
+              <a href="productlist.html?category=Accessories">Accessories</a>
+            </li>
+            <li><a href="productlist.html?category=Apparel">Apparel</a></li>
+            <li><a href="productlist.html?category=Footwear">Footwear</a></li>
+            <li>
+              <a href="productlist.html?category=Free%20Items">Free Items</a>
+            </li>
+            <li>
+              <a href="productlist.html?category=Personal%20Care"
+                >Personal Care</a
+              >
+            </li>
+            <li>
+              <a href="productlist.html?category=Sporting%20Goods"
+                >Sporting Goods</a
+              >
+            </li>
           </ul>
         </nav>
 
@@ -45,14 +57,14 @@
     <main class="wrap">
       <h1 class="section-title index-title">CATEGORIES</h1>
 
-      <section class="index-grid" aria-label="Kategorier">
-        <a class="index-card" href="productlist.html">Accessories</a>
-        <a class="index-card" href="productlist.html">Apparel</a>
-        <a class="index-card" href="productlist.html">Footwear</a>
-        <a class="index-card" href="productlist.html">Free Items</a>
-        <a class="index-card" href="productlist.html">Personal Care</a>
-        <a class="index-card" href="productlist.html">Sporting Goods</a>
-      </section>
+      <!-- JS fylder denne -->
+      <section
+        id="category-grid"
+        class="index-grid"
+        aria-label="Kategorier"
+      ></section>
     </main>
+
+    <script src="index.js"></script>
   </body>
 </html>

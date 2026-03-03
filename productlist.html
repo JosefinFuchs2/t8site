@@ -3,23 +3,34 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Accessories</title>
+    <title>Products</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <!-- header start -->
     <header class="site-header">
       <div class="wrap wrap--header header">
         <a class="logo" href="index.html">LOGO</a>
 
         <nav class="mainnav">
           <ul>
-            <li><a href="productlist.html">Accessories</a></li>
-            <li><a href="productlist.html">Apparel</a></li>
-            <li><a href="productlist.html">Footwear</a></li>
-            <li><a href="productlist.html">Free Items</a></li>
-            <li><a href="productlist.html">Personal Care</a></li>
-            <li><a href="productlist.html">Sporting Goods</a></li>
+            <li>
+              <a href="productlist.html?category=Accessories">Accessories</a>
+            </li>
+            <li><a href="productlist.html?category=Apparel">Apparel</a></li>
+            <li><a href="productlist.html?category=Footwear">Footwear</a></li>
+            <li>
+              <a href="productlist.html?category=Free%20Items">Free Items</a>
+            </li>
+            <li>
+              <a href="productlist.html?category=Personal%20Care"
+                >Personal Care</a
+              >
+            </li>
+            <li>
+              <a href="productlist.html?category=Sporting%20Goods"
+                >Sporting Goods</a
+              >
+            </li>
           </ul>
         </nav>
 
@@ -31,7 +42,7 @@
               alt="Profile"
           /></span>
           <span class="iconbtn"
-            ><img src="img/icons/heart-svgrepo-com-kopi.svg" alt="Favoritter"
+            ><img src="img/icons/heart-svgrepo-com.svg" alt="Favoritter"
           /></span>
           <span class="iconbtn"
             ><img
@@ -42,22 +53,19 @@
       </div>
       <div class="accent-line"></div>
     </header>
-    <!-- header slut -->
 
     <main class="wrap">
       <nav class="breadcrumbs" aria-label="Brødkrumme">
         <ol>
           <li><a href="index.html">Shop</a></li>
           <li aria-hidden="true">/</li>
-          <li aria-current="page">Accessories</li>
+          <li aria-current="page" id="breadcrumb-category">Products</li>
         </ol>
       </nav>
 
-      <h1 class="section-title">ACCESSORIES</h1>
+      <h1 class="section-title" id="category-title">PRODUCTS</h1>
 
-      <section id="productlist-container" class="product-grid">
-        <!-- Produkter hentes dynamisk via JavaScript -->
-      </section>
+      <section id="productlist-container" class="product-grid"></section>
     </main>
 
     <script src="productlist.js"></script>
