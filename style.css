@@ -19,12 +19,12 @@ a {
 .wrap {
   max-width: 1100px;
   margin: auto;
-  padding: 20px;
+  padding: 28px;
 }
 
 .wrap--header {
   max-width: 1400px;
-  padding: 20px 40px;
+  padding: 24px 40px;
 }
 
 /* Header */
@@ -106,7 +106,7 @@ a {
   display: flex;
   gap: 8px;
   list-style: none;
-  margin: 0;
+  margin: 0 0 18px;
   padding: 0;
   font-size: 12px;
   color: #777;
@@ -123,25 +123,26 @@ a {
 
 /* Index side - kategorier */
 .section-title {
-  margin-top: 5px;
+  margin-top: 12px;
+  margin-bottom: 22px;
 }
 
 .index-title {
   font-size: 42px;
   font-weight: 800;
-  margin-top: 40px;
-  margin-bottom: 20px;
+  margin-top: 46px;
+  margin-bottom: 26px;
 }
 
 .index-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 24px;
+  gap: 28px;
 }
 
 .index-card {
   background: #e1dada;
-  height: 90px;
+  height: 96px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -162,8 +163,8 @@ a {
 .product-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 18px;
-  margin-top: 20px;
+  gap: 26px;
+  margin-top: 26px;
 }
 
 .p-card {
@@ -179,11 +180,11 @@ a {
 
 .p-info {
   background: #fff;
-  padding: 12px;
+  padding: 16px;
 }
 
 .p-info p {
-  margin: 0 0 6px;
+  margin: 0 0 8px;
 }
 
 .p-info p:first-child {
@@ -193,7 +194,7 @@ a {
 }
 
 .p-info h2 {
-  margin: 0 0 6px;
+  margin: 0 0 10px;
   font-size: 14px;
   font-weight: 500;
 }
@@ -228,13 +229,13 @@ a {
 .product-layout {
   display: grid;
   grid-template-columns: 1.15fr 0.85fr;
-  gap: 60px;
-  margin-top: 20px;
+  gap: 80px;
+  margin-top: 28px;
 }
 
 .prod-image {
   background: #f8f8f8;
-  padding: 30px;
+  padding: 40px;
   aspect-ratio: 1 / 1;
   display: flex;
   align-items: center;
@@ -251,11 +252,11 @@ a {
 
 .prod-panel .price {
   font-size: 16px;
-  margin: 4px 0 10px;
+  margin: 10px 0 14px;
 }
 
 .prod-panel h1 {
-  margin: 6px;
+  margin: 10px 0 10px;
 }
 
 /* Køb knap */
@@ -265,20 +266,21 @@ a {
   padding: 14px;
   width: 100%;
   cursor: pointer;
-  margin-top: 12px;
+  margin-top: 18px;
+  margin-bottom: 18px;
   border-radius: 6px;
 }
 
-/* Details/accordion */
+/* Details */
 details {
   border-top: 1px solid #eee;
-  padding: 10px 0;
+  padding: 14px 0;
 }
 
 /* Tilbage link */
 .back-link {
   display: inline-block;
-  margin-bottom: 20px;
+  margin-bottom: 24px;
   color: #555;
   font-size: 14px;
 }
@@ -291,7 +293,7 @@ details {
 .stock-status {
   color: #2a9d8f;
   font-size: 14px;
-  margin: 8px 0;
+  margin: 10px 0;
 }
 
 /* Brand */
@@ -299,23 +301,24 @@ details {
   font-size: 12px;
   color: #777;
   text-decoration: underline;
-  margin: 0 0 4px;
+  margin: 0 0 10px;
 }
 
 /* Farvevalg */
 .label {
-  margin: 0 0 6px;
+  margin: 0 0 8px;
   font-size: 12px;
   color: #555;
 }
 
 .colors {
-  margin-top: 6px;
+  margin-top: 14px;
+  margin-bottom: 14px;
 }
 
 .swatches {
   display: flex;
-  gap: 10px;
+  gap: 12px;
 }
 
 .swatch {
@@ -353,25 +356,25 @@ details {
 .sizes {
   border: 0;
   padding: 0;
-  margin: 12px 0 0;
+  margin: 18px 0 0;
 }
 
 .sizes legend {
   font-size: 12px;
   color: #555;
-  margin-bottom: 8px;
+  margin-bottom: 10px;
 }
 
 .size-grid {
   display: grid;
   grid-template-columns: repeat(6, 1fr);
-  gap: 8px;
+  gap: 10px;
 }
 
 .size {
   display: grid;
   place-items: center;
-  padding: 10px 0;
+  padding: 12px 0;
   background: #f3dfe0;
   border-radius: 6px;
   font-size: 11px;
