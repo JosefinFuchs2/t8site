@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Products</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header class="site-header">
+      <div class="wrap wrap--header header">
+        <a class="logo" href="index.html">LOGO</a>
+
+        <nav class="mainnav">
+          <ul>
+            <li>
+              <a href="productlist.html?category=Accessories">Accessories</a>
+            </li>
+            <li><a href="productlist.html?category=Apparel">Apparel</a></li>
+            <li><a href="productlist.html?category=Footwear">Footwear</a></li>
+            <li>
+              <a href="productlist.html?category=Free%20Items">Free Items</a>
+            </li>
+            <li>
+              <a href="productlist.html?category=Personal%20Care"
+                >Personal Care</a
+              >
+            </li>
+            <li>
+              <a href="productlist.html?category=Sporting%20Goods"
+                >Sporting Goods</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <label class="search"><input placeholder="Søg" /></label>
+          <span class="iconbtn">
+            <img
+              src="img/icons/profile-user-avatar-man-person-svgrepo-com.svg"
+              alt="Profile"
+            />
+          </span>
+          <span class="iconbtn">
+            <img src="img/icons/heart-svgrepo-com.svg" alt="Favoritter" />
+          </span>
+          <span class="iconbtn">
+            <img
+              src="img/icons/shopping-bag-svgrepo-com.svg"
+              alt="Shopping bag"
+            />
+          </span>
+        </div>
+      </div>
+
+      <div class="accent-line"></div>
+    </header>
+
+    <main class="wrap">
+      <!-- Breadcrumb -->
+      <nav class="breadcrumbs" aria-label="Brødkrumme">
+        <ol>
+          <li><a href="index.html">Shop</a></li>
+          <li aria-hidden="true">/</li>
+          <li aria-current="page" id="breadcrumb-category">Products</li>
+        </ol>
+      </nav>
+
+      <h1 class="section-title" id="category-title">PRODUCTS</h1>
+
+      <div class="sortbar" aria-label="Sortering">
+        <button type="button" class="sortbtn" data-sort="name" data-dir="asc">
+          Navn A-Z
+        </button>
+        <button type="button" class="sortbtn" data-sort="name" data-dir="desc">
+          Navn Z-A
+        </button>
+        <button type="button" class="sortbtn" data-sort="price" data-dir="asc">
+          Pris lav-høj
+        </button>
+        <button type="button" class="sortbtn" data-sort="price" data-dir="desc">
+          Pris høj-lav
+        </button>
+      </div>
+
+      <section id="productlist-container" class="product-grid"></section>
+    </main>
+
+    <script src="productlist.js"></script>
+  </body>
+</html>
